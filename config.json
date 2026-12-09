@@ -1,0 +1,74 @@
+{
+    "adminPass": "1313",
+    "inLovePass": "1313",
+    "loveMusicUrl": "",
+    "fbUrl": "https:\/\/facebook.com",
+    "tiktokUrl": "https:\/\/tiktok.com",
+    "zaloUrl": "https:\/\/zalo.me",
+    "telegramUrl": "https:\/\/t.me",
+    "profileAvatar": "https:\/\/images.unsplash.com\/photo-1566492031773-4f4e44671857?auto=format&fit=crop&w=400&q=80",
+    "loveAvatar1": "https:\/\/images.unsplash.com\/photo-1566492031773-4f4e44671857?auto=format&fit=crop&w=400&q=80",
+    "loveAvatar2": "https:\/\/images.unsplash.com\/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=300&q=80",
+    "name": "ANH TUAN OFFICIAL",
+    "bio": "Full-Stack Cyber Developer | Cyberpunk UI Designer | Music Lover",
+    "skills": [
+        {
+            "name": "HTML \/ CSS",
+            "percent": 75,
+            "color": "from-cyber-cyan to-blue-500"
+        },
+        {
+            "name": "JavaScript",
+            "percent": 30,
+            "color": "from-amber-400 to-yellow-500"
+        },
+        {
+            "name": "Python",
+            "percent": 33,
+            "color": "from-purple-500 to-cyber-pink"
+        },
+        {
+            "name": "React \/ Node.js",
+            "percent": 65,
+            "color": "from-emerald-400 to-teal-500"
+        }
+    ],
+    "loveLetter": "Gửi công chúa nhỏ của anh! 💖\n\nCảm ơn em đã xuất hiện và làm cho cuộc sống của anh trở nên rực rỡ sắc màu hơn bao giờ hết. Nhớ giữ gìn sức khỏe và luôn tươi cười em nhé!",
+    "playlist": [
+        {
+            "title": "Bài Hát Mới",
+            "artist": "anhtuan.website",
+            "url": ""
+        }
+    ],
+    "files": [
+        {
+            "id": 1,
+            "name": "Cyberpunk_Theme_v4.zip",
+            "type": "Zip Archive",
+            "size": "15.4 MB",
+            "url": "https:\/\/anhtuan.website\/download\/theme"
+        },
+        {
+            "id": 2,
+            "name": "NodeJS_cPanel_Fix_Guide.pdf",
+            "type": "Document",
+            "size": "2.1 MB",
+            "url": "https:\/\/anhtuan.website\/download\/guide"
+        }
+    ],
+    "stories": [
+        {
+            "id": 1,
+            "title": "Ngày Đầu Gặp Nhau",
+            "text": "Khoảnh khắc trao nhau ánh mắt đầu tiên ngọt ngào...",
+            "img": "https:\/\/images.unsplash.com\/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=500&q=80"
+        },
+        {
+            "id": 2,
+            "title": "Kỷ Niệm Mùa Thu",
+            "text": "Cùng nắm tay nhau đi qua những con phố êm đềm...",
+            "img": "https:\/\/images.unsplash.com\/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=500&q=80"
+        }
+    ]
+}
