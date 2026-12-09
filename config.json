@@ -36,16 +36,6 @@
     "loveLetter": "Gửi công chúa nhỏ của anh! 💖\n\nCảm ơn em đã xuất hiện và làm cho cuộc sống của anh trở nên rực rỡ sắc màu hơn bao giờ hết. Nhớ giữ gìn sức khỏe và luôn tươi cười em nhé!",
     "playlist": [
         {
-            "title": "Bài Hát Mới",
-            "artist": "anhtuan.website",
-            "url": ""
-        },
-        {
-            "title": "Gái tây gốc việt (Remix)",
-            "artist": "anhtuan.website",
-            "url": "https:\/\/raw.githubusercontent.com\/atuanx\/nhac\/main\/1796827760744_G_i_T_y_G_c_Vi_t__Thazh_x___ng_Remix__-_Nicole_Nguy_n_ft_Tommy_T_o___H_m_Nay_Em_C__H_ng_M_i_Anh_Gh__-_Air_Remix.mp3"
-        },
-        {
             "title": "Gái tây gốc việt (Remix)",
             "artist": "anhtuan.website",
             "url": "https:\/\/raw.githubusercontent.com\/atuanx\/nhac\/main\/1796827760744_G_i_T_y_G_c_Vi_t__Thazh_x___ng_Remix__-_Nicole_Nguy_n_ft_Tommy_T_o___H_m_Nay_Em_C__H_ng_M_i_Anh_Gh__-_Air_Remix.mp3"
@@ -56,22 +46,7 @@
             "url": "https:\/\/raw.githubusercontent.com\/atuanx\/nhac\/main\/1796828052833_____DJ_2026_Ver2__Beyond___Tr_i_Cao_Bi_n_R_ng_Remix_-_DJ___Remix__Hot_TikTok_-_Douyin_-_Tizh_Music___.mp3"
         }
     ],
-    "files": [
-        {
-            "id": 1,
-            "name": "Cyberpunk_Theme_v4.zip",
-            "type": "Zip Archive",
-            "size": "15.4 MB",
-            "url": "https:\/\/anhtuan.website\/download\/theme"
-        },
-        {
-            "id": 2,
-            "name": "NodeJS_cPanel_Fix_Guide.pdf",
-            "type": "Document",
-            "size": "2.1 MB",
-            "url": "https:\/\/anhtuan.website\/download\/guide"
-        }
-    ],
+    "files": [],
     "stories": [
         {
             "id": 1,
