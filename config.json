@@ -6,6 +6,9 @@
     "tiktokUrl": "https:\/\/tiktok.com\/atuanxx",
     "zaloUrl": "https:\/\/zalo.me\/0338010430",
     "telegramUrl": "https:\/\/t.me",
+    "bankId": "ABBANK",
+    "bankAccount": "0338010430",
+    "bankOwner": "NGUYEN ANH TUAN",
     "profileAvatar": "https:\/\/raw.githubusercontent.com\/atuanx\/nhac\/main\/images\/1796828670376_img.jpg",
     "loveAvatar1": "https:\/\/raw.githubusercontent.com\/atuanx\/nhac\/main\/images\/1796828670376_img.jpg",
     "loveAvatar2": "https:\/\/images.unsplash.com\/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=300&q=80",
@@ -33,8 +36,63 @@
             "color": "from-emerald-400 to-teal-500"
         }
     ],
+    "shopProducts": [
+        {
+            "id": 101,
+            "category": "mxh",
+            "platform": "Facebook",
+            "name": "Tăng 1.000 Follow \/ Like Trang Cá Nhân FB",
+            "price": 35000,
+            "unit": "1.000 Follow",
+            "desc": "Tăng nhanh ổn định, bảo hành tụt 30 ngày, chỉ cần link trang cá nhân."
+        },
+        {
+            "id": 102,
+            "category": "mxh",
+            "platform": "TikTok",
+            "name": "Tăng 1.000 Follow TikTok Bật Live & Giỏ Hàng",
+            "price": 55000,
+            "unit": "1.000 Follow",
+            "desc": "Follow người dùng thật hỗ trợ mở khóa livestream và TikTok Shop."
+        },
+        {
+            "id": 103,
+            "category": "mxh",
+            "platform": "Instagram",
+            "name": "Tăng 1.000 Follow Instagram Quốc Tế \/ Việt",
+            "price": 45000,
+            "unit": "1.000 Follow",
+            "desc": "Tăng độ uy tín tài khoản IG cá nhân và shop bán hàng."
+        },
+        {
+            "id": 201,
+            "category": "tickclone",
+            "platform": "Tích Xanh FB",
+            "name": "Dịch Vụ Up Tích Xanh Facebook Chính Chủ",
+            "price": 350000,
+            "unit": "1 Tài Khoản",
+            "desc": "Hỗ trợ lên tích xanh Facebook chính chủ nhanh chóng, bảo mật tuyệt đối."
+        },
+        {
+            "id": 202,
+            "category": "tickclone",
+            "platform": "Clone FB",
+            "name": "Clone Facebook Cổ \/ Via XMDT Đã Bật 2FA",
+            "price": 25000,
+            "unit": "1 Nick",
+            "desc": "Đầy đủ UID|Pass|2FA|Mail, phù hợp chạy quảng cáo, seeding, nuôi nick."
+        },
+        {
+            "id": 203,
+            "category": "tickclone",
+            "platform": "Clone IG",
+            "name": "Clone Instagram Cổ Trên 1 Năm (Kèm Mail Gốc)",
+            "price": 20000,
+            "unit": "1 Nick",
+            "desc": "Nick IG cổ cứng cáp, hạn chế checkpoint, bàn giao full thông tin."
+        }
+    ],
     "loveLetter": "Gửi công chúa nhỏ của anh! 💖\n\nCảm ơn em đã xuất hiện và làm cho cuộc sống của anh trở nên rực rỡ sắc màu hơn bao giờ hết. Nhớ giữ gìn sức khỏe và luôn tươi cười em nhé!",
-    "adminNotes": "github_pat_11CXBHFBA07fZ6Cebwf34o _xSUSlCyFRXL7UZTSehITxH7sYSMG3WwyP7CWEr4Q914Z6MW4BKShe9EQe2b",
     "playlist": [
         {
             "title": "Trời Cao Biển Rộng (Remix)",
