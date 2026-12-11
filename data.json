@@ -4,23 +4,19 @@
     "avatar": "https://api.dicebear.com/9.x/bottts-neutral/svg?seed=NguyenAnhTuan",
     "bio": "Cyber Developer • Chia sẻ tài nguyên công nghệ, tool tiện ích và âm nhạc.",
     "socials": {
-      "fb": "https://facebook.com/",
-      "tiktok": "https://tiktok.com/",
-      "zalo": "https://zalo.me/",
+      "fb": "https://facebook.com/atuanx",
+      "tiktok": "https://tiktok.com/atuanxx",
+      "zalo": "https://zalo.me/0338010430",
       "tele": "https://t.me/"
     },
     "skills": [
       {
-        "name": "Tiếng Việt",
-        "pct": 100
-      },
-      {
-        "name": "English",
+        "name": "HTML",
         "pct": 75
       },
       {
-        "name": "HTML / CSS / JS",
-        "pct": 90
+        "name": "CSS / JS",
+        "pct": 45
       },
       {
         "name": "Python / Automation",
