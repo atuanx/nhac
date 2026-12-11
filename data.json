@@ -1,0 +1,60 @@
+{
+  "profile": {
+    "name": "Nguyễn Anh Tuấn",
+    "avatar": "https://api.dicebear.com/9.x/bottts-neutral/svg?seed=NguyenAnhTuan",
+    "bio": "Cyber Developer • Chia sẻ tài nguyên công nghệ, tool tiện ích và âm nhạc.",
+    "socials": {
+      "fb": "https://facebook.com/",
+      "tiktok": "https://tiktok.com/",
+      "zalo": "https://zalo.me/",
+      "tele": "https://t.me/"
+    },
+    "skills": [
+      {
+        "name": "Tiếng Việt",
+        "pct": 100
+      },
+      {
+        "name": "English",
+        "pct": 75
+      },
+      {
+        "name": "HTML / CSS / JS",
+        "pct": 90
+      },
+      {
+        "name": "Python / Automation",
+        "pct": 80
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "id": "dl_1",
+      "title": "Cyber UI Starter Pack (Miễn phí)",
+      "desc": "Bộ icon và giao diện phong cách cyber miễn phí.",
+      "url": "https://github.com/atuanx/nhac",
+      "password": ""
+    },
+    {
+      "id": "dl_2",
+      "title": "VIP Resource Config (Có mật khẩu)",
+      "desc": "Tài liệu cấu hình nâng cao (Mật khẩu mẫu: 1234).",
+      "url": "https://anhtuan.website",
+      "password": "1234"
+    }
+  ],
+  "playlist": [
+    {
+      "id": "tr_1",
+      "title": "Cyber Synthwave Demo",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    },
+    {
+      "id": "tr_2",
+      "title": "Neon Horizon Beat",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+    }
+  ],
+  "adminPassHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9"
+}
